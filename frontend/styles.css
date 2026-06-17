@@ -1,0 +1,51 @@
+/* Healthcare Briefing System — minimal hospital-appropriate styling */
+
+/* Primary hospital blue accent on buttons */
+.stButton > button[kind="primary"] {
+    background-color: #1B4F9B;
+    border: none;
+    padding: 0.5rem 2rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+}
+
+.stButton > button[kind="primary"]:hover {
+    background-color: #163d7a;
+}
+
+/* Section headings */
+h2 { color: #1B4F9B; border-bottom: 2px solid #e8eef6; padding-bottom: 0.3rem; }
+h3 { color: #2c3e50; }
+
+/* Metric cards — confidence scores */
+[data-testid="stMetric"] {
+    background: #f4f8ff;
+    border: 1px solid #d0e0f5;
+    border-radius: 8px;
+    padding: 0.8rem 1rem;
+}
+
+/* Briefing output box */
+.briefing-box {
+    background: #ffffff;
+    border: 1px solid #d0e0f5;
+    border-left: 4px solid #1B4F9B;
+    border-radius: 6px;
+    padding: 1.5rem 2rem;
+    line-height: 1.7;
+}
+
+/* Warning banner */
+.stale-warning {
+    background: #fff8e1;
+    border: 1px solid #f9c74f;
+    border-radius: 6px;
+    padding: 0.8rem 1.2rem;
+    color: #7d5a00;
+    font-weight: 500;
+}
+
+/* Status badges */
+.badge-success { color: #1a7a3f; font-weight: 600; }
+.badge-failed  { color: #b91c1c; font-weight: 600; }
+.badge-skipped { color: #92400e; font-weight: 600; }
